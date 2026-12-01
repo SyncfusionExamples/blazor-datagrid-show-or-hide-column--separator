@@ -32,14 +32,19 @@ By using simple CSS styling, you can easily control the visibility of the freeze
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `ShowHideColumnSeparator.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd blazor-datagrid-show-or-hide-column--separator
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
